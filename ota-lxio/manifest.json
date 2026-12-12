@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "model": "LXIO:Unified:v1",
+  "version": "1.4.0",
+  "build": 1004000,
+  "changelog": [
+    "Actualización del ESP32 y del RP2040 local desde cada panel, con selección de P1 o P2.",
+    "Tara general o por flecha para FSR con guardado en la placa.",
+    "Debounce opcional de liberación de 1 a 100 ms, independiente del retrigger.",
+    "Gabinete en P1 con pulsos de 100 ms y tres HOLD de 5 segundos."
+  ],
+  "components": {
+    "p1": {
+      "model": "LXIO:P1-V2:v1",
+      "build": 1004000,
+      "file": "P1_MASTER_LXIO_V2-1004000.bin",
+      "size": 55072,
+      "sha256": "c43d6e797bbd0bedb57fb49debc2f13b8c68f351683239e608b7c064669255f8"
+    },
+    "p2": {
+      "model": "LXIO:P2:v1",
+      "build": 1004000,
+      "file": "P2_SATELLITE-1004000.bin",
+      "size": 40188,
+      "sha256": "6f45d84fa42008454741e3c7af3781ea7c9797dddab0bfb88cef531212404918"
+    },
+    "esp32": {
+      "model": "LXIO:ESP32-N8:v1",
+      "build": 1004000,
+      "file": "ESP32_N8_LXIO-1004000.bin",
+      "size": 1978784,
+      "sha256": "8abe2ec92da20d887e0638d6c149621ba8b820129c9ac3fc9b4eeb703164d84a"
+    }
+  }
+}
