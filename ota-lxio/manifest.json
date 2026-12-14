@@ -1,34 +1,34 @@
 {
   "schema": 1,
   "model": "LXIO:Unified:v1",
-  "version": "1.4.2",
-  "build": 1004002,
+  "version": "1.4.3",
+  "build": 1004003,
   "changelog": [
-    "Phoenix Sync predeterminado en P1. Una respuesta por solicitud USB, con recuperación al superar 900 µs.",
-    "Sin solicitudes durante 1 s, P1 envía solo cambios de entradas. Se conservan los tres modos anteriores.",
-    "Gabinete muestra la actividad OUT. Se mantienen el enlace P2, la tara, el debounce, las luces y los controles virtuales."
+    "P1 permite elegir LXIO v1 (1020) o v2 (1040) desde Gabinete. El cambio reinicia P1.",
+    "P1 guarda la versión USB separada de la tara y los perfiles. La selección se conserva al actualizar por OTA.",
+    "Las dos versiones mantienen Phoenix Sync como modo predeterminado. P2 conserva el enlace anterior."
   ],
   "components": {
     "p1": {
       "model": "LXIO:P1-V2:v1",
-      "build": 1004002,
-      "file": "P1_MASTER_LXIO_V2-1004002.bin",
-      "size": 59320,
-      "sha256": "ae5db070a0bd4e5d32b8a62ae90444975e1bf781ef641499cf27360d9aebc041"
+      "build": 1004003,
+      "file": "P1_MASTER_LXIO_V2-1004003.bin",
+      "size": 60048,
+      "sha256": "e11fcb6b425a3b1cc43bb31ea8e92fcacd1b291a3d006f5a69eda873ea81a12b"
     },
     "p2": {
       "model": "LXIO:P2:v1",
-      "build": 1004002,
-      "file": "P2_SATELLITE-1004002.bin",
-      "size": 42316,
-      "sha256": "16df26fe57677f979285e7d216693b7354d540438f5e5b7b7d59676a18c7a587"
+      "build": 1004003,
+      "file": "P2_SATELLITE-1004003.bin",
+      "size": 42564,
+      "sha256": "5804da5647c403a9ecb7f2e8144e16621ea2d92cb01ef217efc9f0a8bf119873"
     },
     "esp32": {
       "model": "LXIO:ESP32-N8:v1",
-      "build": 1004002,
-      "file": "ESP32_N8_LXIO-1004002.bin",
-      "size": 1983120,
-      "sha256": "b4e8fe328b417f8c95d8c6dd45eb7402985e935fef319af8b598c1fca62e0e99"
+      "build": 1004003,
+      "file": "ESP32_N8_LXIO-1004003.bin",
+      "size": 1986048,
+      "sha256": "1e2b29bc5f502c72a26cb377875f66e5703e4255ceca799479046a669304c870"
     }
   }
 }
