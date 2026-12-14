@@ -1,35 +1,34 @@
 {
   "schema": 1,
   "model": "LXIO:Unified:v1",
-  "version": "1.4.0",
-  "build": 1004000,
+  "version": "1.4.2",
+  "build": 1004002,
   "changelog": [
-    "Actualización del ESP32 y del RP2040 local desde cada panel, con selección de P1 o P2.",
-    "Tara general o por flecha para FSR con guardado en la placa.",
-    "Debounce opcional de liberación de 1 a 100 ms, independiente del retrigger.",
-    "Gabinete en P1 con pulsos de 100 ms y tres HOLD de 5 segundos."
+    "Phoenix Sync predeterminado en P1. Una respuesta por solicitud USB, con recuperación al superar 900 µs.",
+    "Sin solicitudes durante 1 s, P1 envía solo cambios de entradas. Se conservan los tres modos anteriores.",
+    "Gabinete muestra la actividad OUT. Se mantienen el enlace P2, la tara, el debounce, las luces y los controles virtuales."
   ],
   "components": {
     "p1": {
       "model": "LXIO:P1-V2:v1",
-      "build": 1004000,
-      "file": "P1_MASTER_LXIO_V2-1004000.bin",
-      "size": 55072,
-      "sha256": "c43d6e797bbd0bedb57fb49debc2f13b8c68f351683239e608b7c064669255f8"
+      "build": 1004002,
+      "file": "P1_MASTER_LXIO_V2-1004002.bin",
+      "size": 59320,
+      "sha256": "ae5db070a0bd4e5d32b8a62ae90444975e1bf781ef641499cf27360d9aebc041"
     },
     "p2": {
       "model": "LXIO:P2:v1",
-      "build": 1004000,
-      "file": "P2_SATELLITE-1004000.bin",
-      "size": 40188,
-      "sha256": "6f45d84fa42008454741e3c7af3781ea7c9797dddab0bfb88cef531212404918"
+      "build": 1004002,
+      "file": "P2_SATELLITE-1004002.bin",
+      "size": 42316,
+      "sha256": "16df26fe57677f979285e7d216693b7354d540438f5e5b7b7d59676a18c7a587"
     },
     "esp32": {
       "model": "LXIO:ESP32-N8:v1",
-      "build": 1004000,
-      "file": "ESP32_N8_LXIO-1004000.bin",
-      "size": 1978784,
-      "sha256": "8abe2ec92da20d887e0638d6c149621ba8b820129c9ac3fc9b4eeb703164d84a"
+      "build": 1004002,
+      "file": "ESP32_N8_LXIO-1004002.bin",
+      "size": 1983120,
+      "sha256": "b4e8fe328b417f8c95d8c6dd45eb7402985e935fef319af8b598c1fca62e0e99"
     }
   }
 }
